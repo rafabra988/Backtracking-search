@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1670702562 source:c:\users\rafae\onedrive\desktop\bus_prof\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<assert.h>
+
+1669487232 c:\users\rafae\onedrive\desktop\bus_prof\headers.h
+	<stdbool.h>
+
+1669489517 c:\users\rafae\onedrive\desktop\bus_prof\prototipo.h
+	<stdbool.h>
+
+1670702562 source:c:\users\rafae\onedrive\desktop\av!\bus_backtracking\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<assert.h>
+
+1670970239 source:c:\users\rafae\onedrive - funda«√o centro universit¡rio estadual da zona oeste - uezo\inteligencia computacional\av!\bus_backtracking\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<assert.h>
+
+1670970319 source:c:\users\rafae\onedrive\desktop\bus_backtracking\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<assert.h>
+
